@@ -1,0 +1,21 @@
+﻿ID,Task name,Start,Finish
+S-DRN,Temporary drainage and services,2027-03-18,2027-03-22
+L07-FRM,Level 7: formwork and falsework,2027-08-04,2027-08-06
+L07-RBR,Level 7: reinforcement,2027-08-06,2027-08-10
+L07-MIN,Level 7: MEP inserts and sleeves,2027-08-09,2027-08-10
+L07-PPI,Level 7: pre-pour inspection,2027-08-10,2027-08-10
+L07-CON,"Level 7: pour columns, walls and slab",2027-08-10,2027-08-11
+L07-CUR,Level 7: concrete curing,2027-08-11,2027-08-14
+L07-AUT,Level 7: strip and reshore authorisation,2027-08-16,2027-08-16
+L07-STR,Level 7: strip formwork and reshore,2027-08-16,2027-08-17
+L07-FCD,Level 7: façade panels,2027-08-24,2027-08-28
+L07-RIS,Level 7: service risers,2027-08-17,2027-08-19
+L07-DCT,Level 7: HVAC ducts,2027-08-19,2027-08-26
+L07-PIP,Level 7: water and waste pipes,2027-08-20,2027-08-26
+L07-SPK,Level 7: sprinkler pipes,2027-08-20,2027-08-26
+L07-TRY,Level 7: cable trays and conduits,2027-08-21,2027-08-26
+L07-PTS,Level 7: pipe pressure test,2027-08-26,2027-08-26
+L07-PAR,Level 7: partition framing,2027-08-21,2027-08-28
+L07-WPF,Level 7: wet-area waterproofing,2027-08-28,2027-08-30
+L07-WPT,Level 7: 24-hour flood test,2027-08-30,2027-08-31
+L07-TIL,Level 7: wet-area tiling,2027-08-31,2027-09-02
