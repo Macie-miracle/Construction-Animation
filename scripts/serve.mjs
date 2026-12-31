@@ -1,0 +1,3 @@
+import { createServer } from 'node:http'; import { readFile } from 'node:fs/promises'; import { normalize, extname } from 'node:path';
+const root = new URL('../dist/', import.meta.url).pathname, port = +process.env.PORT || 4173, T = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.wasm': 'application/wasm' };
+export const server = createServer(async (q, r) => { try { const p = normalize(decodeURIComponent(new URL(q.url, 'http://x').pathname)).replace(/^([/\\]|\.\.)+/, '') || 'index.html', b = await readFile(root + p); r.writeHead(200, { 'content-type': T[extname(p)] || 'application/octet-stream' }).end(b); } catch { r.writeHead(404).end('Not found'); } }).listen(port, '127.0.0.1', () => console.log(`Open http://localhost:${port}`));

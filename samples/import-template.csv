@@ -1,0 +1,4 @@
+﻿Activity ID,Name,WBS,Zone,Start,Finish,Duration,Duration unit,Calendar,Predecessors,Trade,Milestone,Baseline start,Baseline finish,Actual start,Actual finish
+A100,Survey and set-out,Mobilisation,SITE,2027-01-04 08:00,2027-01-06 17:00,3,d,CREW,,Survey,,,,,
+A110,Level 1: pour slab,Structure/Level 01,L01,2027-01-07 08:00,2027-01-07 17:00,1,d,CREW,A100,Structural frame,,,,,
+A120,Slab complete,Structure/Level 01,L01,2027-01-07 17:00,2027-01-07 17:00,0,d,CREW,A110FS+0h,,yes,,,,
